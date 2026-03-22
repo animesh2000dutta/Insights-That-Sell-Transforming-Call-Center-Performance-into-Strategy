@@ -1,0 +1,4 @@
+Leveraged Power BI to build four comprehensive dashboards that turned 10,000 call centre records into a compelling story of performance, opportunity, and growth for a Canada-based IT support provider. 
+By analysing sales outcomes, customer sentiment, and operational metrics, I uncovered that top sales performers and top call handlers were not always the same individuals—revealing a powerful opportunity for role specialisation and targeted training. 
+Strategic recommendations delivered to the board included launching win-back campaigns for inactive clients, reducing wait times to boost satisfaction, and doubling down on Subscription Enterprise—the product driving the highest revenue. 
+This project reflects a core strength: translating data into narratives that resonate with both operations and marketing teams to drive measurable business results.
